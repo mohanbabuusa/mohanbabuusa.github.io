@@ -1,257 +1,778 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mohan Babu Jeeva | Cloud Data Engineer</title>
+
+  <title>Mohan Babu Jeeva | Cloud Data & AI Solutions Architect</title>
+
+  <meta
+    name="description"
+    content="Portfolio of Mohan Babu Jeeva - Cloud Data & AI Solutions Architect specializing in AWS, Databricks, Lakehouse, AdTech, Data Engineering, Generative AI, and Agentic AI."
+  />
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
-      font-family: Arial, sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
       margin: 0;
-      line-height: 1.6;
-      color: #222;
+      line-height: 1.65;
+      color: #1f2937;
       background: #f5f7fa;
     }
 
     header {
-      background: #0f172a;
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
       color: white;
-      padding: 50px 20px;
+      padding: 70px 20px;
       text-align: center;
     }
 
     header h1 {
       margin: 0;
-      font-size: 36px;
+      font-size: 42px;
+    }
+
+    header h2 {
+      margin: 10px 0;
+      font-size: 24px;
+      font-weight: normal;
+      color: #dbeafe;
+      border: none;
     }
 
     header p {
-      font-size: 18px;
-      margin-top: 10px;
+      font-size: 17px;
+      max-width: 900px;
+      margin: 12px auto;
+    }
+
+    .header-links {
+      margin-top: 25px;
+    }
+
+    .header-links a {
+      display: inline-block;
+      color: white;
+      text-decoration: none;
+      margin: 6px 8px;
+      padding: 8px 14px;
+      border: 1px solid rgba(255,255,255,0.5);
+      border-radius: 6px;
+    }
+
+    .header-links a:hover {
+      background: white;
+      color: #1e3a8a;
     }
 
     nav {
-      background: #1e293b;
-      padding: 12px;
+      background: #111827;
+      padding: 14px;
       text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
     }
 
     nav a {
       color: white;
-      margin: 0 15px;
+      margin: 0 14px;
       text-decoration: none;
       font-weight: bold;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #93c5fd;
     }
 
     section {
-      max-width: 1000px;
-      margin: 30px auto;
+      max-width: 1100px;
+      margin: 35px auto;
       background: white;
-      padding: 30px;
-      border-radius: 10px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      padding: 35px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.07);
     }
 
     h2 {
       color: #0f172a;
-      border-bottom: 2px solid #2563eb;
+      border-bottom: 3px solid #2563eb;
       padding-bottom: 8px;
+      margin-top: 0;
+    }
+
+    h3 {
+      color: #1d4ed8;
+      margin-bottom: 5px;
+    }
+
+    h4 {
+      color: #334155;
+      margin-bottom: 5px;
+    }
+
+    .job,
+    .project {
+      margin-bottom: 32px;
+    }
+
+    .job-date {
+      color: #64748b;
+      font-weight: bold;
+    }
+
+    .highlight-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-top: 25px;
+    }
+
+    .highlight-card {
+      background: #f8fafc;
+      border-left: 4px solid #2563eb;
+      padding: 18px;
+      border-radius: 8px;
+    }
+
+    .highlight-card strong {
+      display: block;
+      color: #1e3a8a;
+      font-size: 22px;
+    }
+
+    .skills-group {
+      margin-bottom: 25px;
+    }
+
+    .skills-group h3 {
+      color: #0f172a;
+      font-size: 18px;
     }
 
     .skills span {
       display: inline-block;
       background: #e0ecff;
       color: #1e3a8a;
-      padding: 8px 12px;
-      margin: 6px;
-      border-radius: 20px;
-      font-size: 14px;
+      padding: 7px 11px;
+      margin: 5px;
+      border-radius: 18px;
+      font-size: 13px;
     }
 
-    .project, .job {
-      margin-bottom: 25px;
+    .project {
+      padding: 20px;
+      background: #f8fafc;
+      border-left: 4px solid #2563eb;
+      border-radius: 8px;
     }
 
-    .project h3, .job h3 {
-      margin-bottom: 5px;
-      color: #1e40af;
+    .project a {
+      font-weight: bold;
+    }
+
+    .cta {
+      text-align: center;
+      background: #eff6ff;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 10px;
+      background: #2563eb;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .cta a:hover {
+      background: #1d4ed8;
     }
 
     footer {
       text-align: center;
-      padding: 25px;
+      padding: 28px;
       background: #0f172a;
       color: white;
-      margin-top: 30px;
+      margin-top: 40px;
     }
 
     a {
       color: #2563eb;
     }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 32px;
+      }
+
+      header h2 {
+        font-size: 20px;
+      }
+
+      nav {
+        position: static;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px 8px;
+      }
+
+      section {
+        margin: 20px 12px;
+        padding: 24px;
+      }
+    }
   </style>
 </head>
+
 <body>
 
-  <header>
-    <h1>Mohan Babu Jeeva</h1>
-    <p>Cloud Data Engineer | AdSales Media Analytics | AWS | Databricks | GenAI | Agentic AI</p>
+<header>
+  <h1>Mohan Babu Jeeva</h1>
+
+  <h2>Cloud Data & AI Solutions Architect</h2>
+
+  <p>
+    AWS | Databricks | Lakehouse | Distributed Data Platforms |
+    Media & AdTech | Generative AI | Agentic AI
+  </p>
+
+  <p>
+    Designing scalable cloud, data, analytics, and AI architectures that translate
+    complex business problems into production-ready technology solutions.
+  </p>
+
+  <div class="header-links">
+    <a href="mailto:jmohanbabu92@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/mohanbabu-jeeva/" target="_blank">LinkedIn</a>
+    <a href="https://mohanbabuusa.medium.com" target="_blank">Medium</a>
+    <a href="https://github.com/mohanbabuusa" target="_blank">GitHub</a>
+  </div>
+</header>
+
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#impact">Impact</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+
+<section id="about">
+  <h2>About Me</h2>
+
+  <p>
+    Cloud Data & AI Solutions Architect / Senior Data Engineer with 10+ years
+    of experience across Data Engineering, Cloud Infrastructure, Analytics,
+    and Product Development, with deep domain expertise in Media & Entertainment
+    and Ad Sales.
+  </p>
+
+  <p>
+    I design scalable cloud-native data platforms, Lakehouse architectures,
+    distributed processing frameworks, event-driven solutions, enterprise data
+    models, and AI-enabled applications using AWS, Databricks, Spark, Python,
+    Scala, Snowflake, Apache Iceberg, and Amazon Bedrock.
+  </p>
+
+  <p>
+    My focus is on translating complex business and technical requirements into
+    architecture patterns, integration strategies, prototypes, implementation
+    roadmaps, and measurable business outcomes while partnering with Product,
+    Engineering, Analytics, and leadership teams.
+  </p>
+</section>
+
+
+<section id="impact">
+  <h2>Selected Impact</h2>
+
+  <div class="highlight-grid">
+
+    <div class="highlight-card">
+      <strong>8+ hrs → ~2 hrs</strong>
+      Spark and EMR Serverless workload optimization.
+    </div>
+
+    <div class="highlight-card">
+      <strong>~$3K / week</strong>
+      Compute savings through Spark optimization and architecture tuning.
+    </div>
+
+    <div class="highlight-card">
+      <strong>100+ Tables</strong>
+      Enterprise Ad Sales fact and dimension data ecosystem.
+    </div>
+
+    <div class="highlight-card">
+      <strong>50+ Workflows</strong>
+      Manual analytical processes converted into reusable/self-service solutions.
+    </div>
+
+    <div class="highlight-card">
+      <strong>60+ hrs / week</strong>
+      Analyst capacity recovered through automation and productization.
+    </div>
+
+    <div class="highlight-card">
+      <strong>22%</strong>
+      Improvement in advertiser attribution accuracy.
+    </div>
+
+  </div>
+</section>
+
+
+<section id="experience">
+  <h2>Professional Experience</h2>
+
+
+  <div class="job">
+    <h3>Cloud Data Engineer | Solutions Architecture Focus</h3>
+    <h4>NBCUniversal Media LLC</h4>
+    <p class="job-date">Dec 2020 – Present</p>
+
+    <ul>
+      <li>
+        Architect and deliver scalable cloud-native data, analytics, and AI solutions
+        across AWS and Databricks using Spark, Python, Scala, Snowflake,
+        Apache Iceberg, and serverless technologies.
+      </li>
+
+      <li>
+        Define enterprise data architecture across 100+ fact and dimension tables
+        and 200+ business attributes, establishing governed Ad Sales source-of-truth
+        datasets for analytics, reporting, APIs, and outbound data sharing.
+      </li>
+
+      <li>
+        Architect event-driven and configuration-driven processing frameworks
+        supporting billions of records and petabyte-scale FreeWheel and AdTech datasets.
+      </li>
+
+      <li>
+        Designed Medallion/Lakehouse architectures using Apache Iceberg for
+        high-volume advertising datasets, improving scalability, schema evolution,
+        governance, reliability, and analytical consumption.
+      </li>
+
+      <li>
+        Architected and optimized Spark and Spark Structured Streaming workloads
+        on Amazon EMR Serverless by analyzing joins, shuffle behavior, partitioning,
+        executor/driver configuration, and memory utilization, reducing processing
+        time from 8+ hours to approximately 2 hours and saving about $3K per week.
+      </li>
+
+      <li>
+        Designed enterprise data integration solutions across FreeWheel,
+        Google Ad Manager, MOAT, Nielsen, Publisher SSPs, Digital Order Management
+        systems, and internal AdTech platforms.
+      </li>
+
+      <li>
+        Led modernization initiatives replacing legacy MicroStrategy-based extract
+        workflows with AWS Lambda/serverless solutions and evaluating migration
+        from Control-M/EC2 scheduling to Amazon MWAA / Apache Airflow.
+      </li>
+
+      <li>
+        Designed proactive Data Quality and Revenue Reconciliation controls
+        using AWS Glue Data Quality and DQDL to identify anomalies before
+        impacting downstream analytics and financial reporting.
+      </li>
+
+      <li>
+        Architected AWS Lake Formation-based governed data-sharing solutions
+        using fine-grained table and column access controls for secure
+        distribution of non-PII enterprise data.
+      </li>
+
+      <li>
+        Enabled data interoperability and secure collaboration through
+        governed data-sharing and data clean-room patterns across enterprise teams.
+      </li>
+
+      <li>
+        Designed an advertiser mapping solution using deterministic AI/ML,
+        fuzzy matching, scoring thresholds, and override hierarchies,
+        improving attribution accuracy by 22% across large-scale billing workflows.
+      </li>
+
+      <li>
+        Productized 50+ manual analytics workflows into reusable SQL and
+        transformation frameworks, recovering 60+ analyst hours weekly.
+      </li>
+
+      <li>
+        Architected an enterprise Retrieval-Augmented Generation solution
+        using Amazon Bedrock, vector embeddings, ECS Fargate, Docker,
+        Terraform, and Streamlit.
+      </li>
+
+      <li>
+        Designed proactive campaign pacing and FODR risk-monitoring solutions
+        using FreeWheel data and APIs to identify potential under-delivery and
+        over-delivery conditions.
+      </li>
+
+      <li>
+        Designed SLA-critical data solutions supporting major live and streaming
+        events including Olympics, FIFA, NBA, NFL, and Super Bowl campaigns.
+      </li>
+
+      <li>
+        Lead and mentor Data, AI, and BI engineers while contributing to
+        architecture reviews, POCs, engineering standards, technical roadmaps,
+        Agile delivery, and technology evaluations.
+      </li>
+
+      <li>
+        Present architecture options, design trade-offs, prototypes, and technical
+        recommendations to Product leaders, Directors, Engineering teams,
+        and business stakeholders.
+      </li>
+    </ul>
+  </div>
+
+
+  <div class="job">
+    <h3>DevOps Engineer / Business Analyst</h3>
+    <h4>SS Solution Align LLC & Indus Group Inc</h4>
+    <p class="job-date">Jun 2020 – Dec 2020</p>
+
+    <ul>
+      <li>
+        Supported AWS-based application environments including load balancing,
+        API Gateway, networking, access controls, and application integrations.
+      </li>
+
+      <li>
+        Developed serverless workflows using AWS Lambda and API Gateway,
+        including secure pre-signed URL file-access solutions.
+      </li>
+
+      <li>
+        Supported Blue/Green deployment strategies, environment management,
+        release coordination, and production deployments.
+      </li>
+
+      <li>
+        Gathered business requirements and developed BRDs, functional documentation,
+        QBR/MBR reports, and SQL-based validation and analysis.
+      </li>
+    </ul>
+  </div>
+
+
+  <div class="job">
+    <h3>Senior System Engineer</h3>
+    <h4>Nestlé S.A. & Catholic Health Initiatives via Wipro Technologies</h4>
+    <p class="job-date">Jul 2013 – Jun 2018</p>
+
+    <ul>
+      <li>
+        Managed enterprise infrastructure across 5,000+ physical and virtual
+        servers supporting global operations across North America, Europe,
+        and Australia.
+      </li>
+
+      <li>
+        Led infrastructure modernization from HP Blade physical servers
+        to VMware and AWS, supporting application, database, storage,
+        high-availability, and disaster-recovery requirements.
+      </li>
+
+      <li>
+        Supported and troubleshot Windows Server 2003/2008, Active Directory,
+        SQL Server, MySQL, storage, networking, and enterprise application dependencies.
+      </li>
+
+      <li>
+        Supported database administration, reporting, data migration,
+        backup/recovery, and infrastructure modernization activities
+        across Healthcare and Consumer industry environments.
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+<section id="projects">
+  <h2>Featured Projects & Experiments</h2>
+
+
+  <div class="project">
+    <h3>Enterprise RAG Application on Amazon Bedrock</h3>
+
     <p>
-      <a href="mailto:jmohanbabu92@gmail.com">Email</a> |
-      <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank">LinkedIn</a> |
-      <a href="https://mohanbabuusa.medium.com" target="_blank">Medium</a> |
-      <a href="https://github.com/mohanbabuusa" target="_blank">GitHub</a>
+      Designed and deployed an enterprise Retrieval-Augmented Generation
+      application using Amazon Bedrock, vector embeddings, ECS Fargate,
+      Docker, Terraform, and Streamlit.
     </p>
-  </header>
 
-  <nav>
-    <a href="#about">About</a>
-    <a href="#experience">Experience</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#education">Education</a>
-    <a href="#contact">Contact</a>
-  </nav>
+    <a
+      href="https://mohanbabuusa.medium.com/building-and-deploying-an-enterprise-rag-application-on-aws-bedrock-using-ecs-fargate-terraform-23f4d22ecb94"
+      target="_blank">
+      Read the Medium Article
+    </a>
+  </div>
 
-  <section id="about">
-    <h2>About Me</h2>
+
+  <div class="project">
+    <h3>Prompt Engineering vs Context Engineering + MCP</h3>
+
     <p>
-      Data Evangelist and Cloud Data Engineer with 8+ years of experience in Data Engineering,
-      Cloud Infrastructure, Analytics, and Product Development, specializing in Media & Entertainment
-      and Ad Sales Analytics domains.
+      Built a Sports & Tourism AI Lab using Amazon Nova Lite, RAG, FAISS,
+      and Model Context Protocol to compare predefined retrieval/prompt
+      strategies with dynamically selected context and tools using the same LLM.
     </p>
+  </div>
+
+
+  <div class="project">
+    <h3>Lambda vs Lambda MicroVM Benchmark Lab</h3>
+
     <p>
-      Experienced in building scalable cloud-native data platforms, ETL pipelines, modern analytics
-      architectures, revenue intelligence platforms, and AI-driven solutions using AWS, Databricks,
-      Spark, Scala, Python, Snowflake, Amazon Bedrock, and Agentic AI frameworks.
+      Exploring serverless architecture patterns by benchmarking identical
+      workloads across AWS Lambda and Lambda MicroVM environments,
+      focusing on latency, startup behavior, CPU/file workloads,
+      operational characteristics, and cost.
     </p>
-  </section>
+  </div>
 
-  <section id="experience">
-    <h2>Professional Experience</h2>
 
-    <div class="job">
-      <h3>Cloud Data Engineer | NBCUniversal – InfoCepts LLC</h3>
-      <p><strong>Dec 2020 – Present</strong></p>
-      <ul>
-        <li>Built scalable serverless data pipelines and cloud-native analytics platforms using AWS, Spark, Scala, Python, and Apache Iceberg.</li>
-        <li>Designed AdSales revenue analytics by integrating FreeWheel, Google Ad Manager, MOAT, Nielsen, ComScore, SSP platforms, Operative, and internal AdTech systems.</li>
-        <li>Developed dashboards and reporting frameworks for programmatic advertising, yield optimization, audience measurement, pacing analytics, and revenue reconciliation.</li>
-        <li>Improved advertiser attribution accuracy by 22% across 9-figure billing workflows using deterministic AI/ML-based mapping rules.</li>
-        <li>Productized 50+ manual analytical workflows, saving 60+ analyst hours weekly.</li>
-        <li>Led and mentored engineers while contributing to architecture, Agile delivery, automation, and AI-driven engineering practices.</li>
-      </ul>
+  <div class="project">
+    <h3>Ad Sales Revenue & Campaign Intelligence</h3>
+
+    <p>
+      Designed analytical and data integration solutions across FreeWheel,
+      GAM, SSP platforms, MOAT, Nielsen, and internal AdTech systems to enable
+      campaign pacing, revenue reconciliation, inventory planning,
+      performance analytics, and operational decision-making.
+    </p>
+  </div>
+
+
+  <div class="project">
+    <h3>Performance Insights Hub & Inventory Management</h3>
+
+    <p>
+      Partnered with Ad Sales Product teams on data architecture and analytical
+      capabilities supporting portfolio visibility, sell-through analysis,
+      inventory allocation, capacity planning, forecasting, and optimization.
+    </p>
+  </div>
+</section>
+
+
+<section id="skills">
+  <h2>Architecture, Skills & Technologies</h2>
+
+
+  <div class="skills-group">
+    <h3>Solution Architecture</h3>
+
+    <div class="skills">
+      <span>Cloud Solution Architecture</span>
+      <span>Data & Analytics Architecture</span>
+      <span>Lakehouse Architecture</span>
+      <span>Event-Driven Architecture</span>
+      <span>Serverless Architecture</span>
+      <span>Distributed Systems</span>
+      <span>Integration Architecture</span>
+      <span>Architecture Reviews</span>
+      <span>POC Development</span>
+      <span>Technical Roadmaps</span>
+      <span>Trade-off Analysis</span>
     </div>
+  </div>
 
-    <div class="job">
-      <h3>DevOps Engineer / Business Analyst | SS Solution Align LLC & Indus Group Inc</h3>
-      <p><strong>June 2020 – Dec 2020</strong></p>
-      <ul>
-        <li>Worked in Agile/SCRUM teams to gather requirements, document workflows, and support sprint delivery.</li>
-        <li>Implemented AWS cloud services within secure VPC environments.</li>
-        <li>Developed serverless solutions using AWS Lambda and API Gateway for secure file access.</li>
-        <li>Performed SQL-based data validation, Gap Analysis, SWOT Analysis, and feasibility studies.</li>
-      </ul>
+
+  <div class="skills-group">
+    <h3>Data Engineering & Platforms</h3>
+
+    <div class="skills">
+      <span>Databricks</span>
+      <span>Apache Spark</span>
+      <span>Spark Structured Streaming</span>
+      <span>Apache Iceberg</span>
+      <span>Snowflake</span>
+      <span>Lakehouse</span>
+      <span>Medallion Architecture</span>
+      <span>ETL / ELT</span>
+      <span>Data Modeling</span>
+      <span>Star Schema</span>
+      <span>Data Governance</span>
+      <span>Data Quality</span>
+      <span>Data Interoperability</span>
     </div>
+  </div>
 
-    <div class="job">
-      <h3>Cloud Infrastructure & DevOps Engineer | Nestlé S.A. & Catholic Health Initiatives</h3>
-      <p><strong>July 2013 – June 2018</strong></p>
-      <ul>
-        <li>Designed and supported enterprise-scale VMware, Windows, and AWS cloud infrastructure solutions.</li>
-        <li>Managed AWS services including EC2, RDS, VPC, S3, EFS, Glacier, Route 53, ELB, Auto Scaling, IAM, and CloudWatch.</li>
-        <li>Performed large-scale P2V and V2C migrations for 1000+ servers using AWS SMS, CloudEndure, and PlateSpin.</li>
-        <li>Automated CI/CD pipelines using Docker, Ansible, Git, YAML playbooks, and AWS-native services.</li>
-      </ul>
-    </div>
-  </section>
 
-  <section id="projects">
-    <h2>Featured Projects</h2>
+  <div class="skills-group">
+    <h3>AWS & Cloud</h3>
 
-    <div class="project">
-      <h3>Enterprise RAG Application on AWS Bedrock</h3>
-      <p>
-        Designed and deployed an enterprise Retrieval-Augmented Generation application using Amazon Bedrock,
-        ECS Fargate, Docker, Terraform, Streamlit, and vector embeddings.
-      </p>
-      <p>
-        <a href="https://mohanbabuusa.medium.com/building-and-deploying-an-enterprise-rag-application-on-aws-bedrock-using-ecs-fargate-terraform-23f4d22ecb94" target="_blank">
-          Read Medium Article
-        </a>
-      </p>
-    </div>
-
-    <div class="project">
-      <h3>AdSales Revenue & Campaign Performance Analytics</h3>
-      <p>
-        Built campaign performance and revenue analytics solutions integrating FreeWheel, GAM, MOAT,
-        Nielsen, ComScore, SSPs, and internal AdTech platforms to support monetization, pacing,
-        inventory forecasting, and revenue reconciliation.
-      </p>
-    </div>
-
-    <div class="project">
-      <h3>Performance Insights Hub & Inventory Management</h3>
-      <p>
-        Partnered with NBCUniversal Ad Sales Product teams to extract and deliver data for PIH,
-        enabling performance visibility, portfolio availability insights, sell-through tracking,
-        allocation analysis, and inventory capacity planning.
-      </p>
-    </div>
-  </section>
-
-  <section id="skills">
-    <h2>Skills & Tools</h2>
     <div class="skills">
       <span>AWS</span>
-      <span>Databricks</span>
-      <span>Spark</span>
-      <span>Scala</span>
+      <span>EMR Serverless</span>
+      <span>Lambda</span>
+      <span>Athena</span>
+      <span>Glue</span>
+      <span>MWAA</span>
+      <span>EventBridge</span>
+      <span>S3</span>
+      <span>Lake Formation</span>
+      <span>ECS Fargate</span>
+      <span>IAM</span>
+      <span>CloudWatch</span>
+      <span>API Gateway</span>
+    </div>
+  </div>
+
+
+  <div class="skills-group">
+    <h3>Programming & Automation</h3>
+
+    <div class="skills">
       <span>Python</span>
+      <span>Scala</span>
       <span>SQL</span>
-      <span>Snowflake</span>
-      <span>Apache Iceberg</span>
-      <span>Apache Airflow / MWAA</span>
-      <span>dbt</span>
+      <span>Shell</span>
       <span>Terraform</span>
       <span>Docker</span>
-      <span>ECS Fargate</span>
+      <span>GitHub</span>
+      <span>GitLab</span>
+      <span>CI/CD</span>
+    </div>
+  </div>
+
+
+  <div class="skills-group">
+    <h3>AI & Generative AI</h3>
+
+    <div class="skills">
       <span>Amazon Bedrock</span>
       <span>RAG</span>
+      <span>Vector Embeddings</span>
       <span>Agentic AI</span>
+      <span>MCP</span>
+      <span>Prompt Engineering</span>
+      <span>Context Engineering</span>
+      <span>AI-assisted Analytics</span>
+    </div>
+  </div>
+
+
+  <div class="skills-group">
+    <h3>AdTech & Media Analytics</h3>
+
+    <div class="skills">
       <span>FreeWheel</span>
       <span>Google Ad Manager</span>
+      <span>Publisher SSPs</span>
       <span>MOAT</span>
       <span>Nielsen</span>
-      <span>ComScore</span>
-      <span>MicroStrategy</span>
+      <span>Programmatic Advertising</span>
+      <span>Campaign Delivery</span>
+      <span>Inventory Analytics</span>
+      <span>Revenue Analytics</span>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="education">
-    <h2>Education & Certifications</h2>
-    <ul>
-      <li>Master of Science in Engineering Management – Florida Institute of Technology</li>
-      <li>Bachelor’s in Instrumentation & Control Systems Engineering – PSG College of Technology</li>
-      <li>AWS Certified Solutions Architect Associate</li>
-      <li>Databricks Certified Data Engineer Associate</li>
-      <li>Databricks Generative AI Associate</li>
-    </ul>
-  </section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:jmohanbabu92@gmail.com">jmohanbabu92@gmail.com</a></p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank">Update LinkedIn URL</a></p>
-    <p>Medium: <a href="https://mohanbabuusa.medium.com" target="_blank">mohanbabuusa.medium.com</a></p>
-    <p>GitHub: <a href="https://github.com/mohanbabuusa" target="_blank">github.com/mohanbabuusa</a></p>
-  </section>
+<section id="education">
+  <h2>Education & Certifications</h2>
 
-  <footer>
-    <p>© 2026 Mohan Babu Jeeva | Cloud Data Engineer Portfolio</p>
-  </footer>
+  <h3>Master of Science in Engineering Management</h3>
+  <p>
+    Florida Institute of Technology, Melbourne, Florida
+  </p>
+
+  <p>
+    Academic focus included Statistical Analysis & Hypothesis Testing,
+    Game Theory & Decision Analysis, Agile, Kanban, Six Sigma,
+    Project Management, and Technology Commercialization.
+  </p>
+
+  <p>
+    Served as a Graduate Assistant supporting Senior Design / Capstone projects,
+    including requirements analysis, technical problem-solving,
+    design reviews, documentation, and project execution.
+  </p>
+
+
+  <h3>Bachelor's in Instrumentation & Control Systems Engineering</h3>
+
+  <p>
+    PSG College of Technology, Coimbatore, India
+  </p>
+
+
+  <h3>Certifications</h3>
+
+  <ul>
+    <li>AWS Certified Solutions Architect – Associate</li>
+    <li>Databricks Certified Data Engineer – Associate</li>
+    <li>Databricks Certified Generative AI Engineer Associate</li>
+  </ul>
+</section>
+
+
+<section id="contact" class="cta">
+  <h2>Let's Connect</h2>
+
+  <p>
+    Interested in discussing Cloud Architecture, Data Platforms,
+    Databricks, AdTech, Generative AI, Agentic AI,
+    or Solutions Architecture opportunities?
+  </p>
+
+  <a href="mailto:jmohanbabu92@gmail.com">Contact Me</a>
+
+  <p>
+    <a href="https://www.linkedin.com/in/mohanbabu-jeeva/" target="_blank">
+      LinkedIn
+    </a>
+    |
+    <a href="https://mohanbabuusa.medium.com" target="_blank">
+      Medium
+    </a>
+    |
+    <a href="https://github.com/mohanbabuusa" target="_blank">
+      GitHub
+    </a>
+  </p>
+</section>
+
+
+<footer>
+  <p>
+    © 2026 Mohan Babu Jeeva |
+    Cloud Data & AI Solutions Architect
+  </p>
+</footer>
 
 </body>
 </html>
-```
